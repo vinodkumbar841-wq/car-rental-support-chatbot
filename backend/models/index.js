@@ -1,0 +1,17 @@
+module.exports = {
+  User: require('./User'),
+  Dealer: require('./Dealer'),
+  Vehicle: require('./Vehicle'),
+  Booking: require('./Booking'),
+  Payment: require('./Payment'),
+  ChatSession: require('./ChatSession'),
+  ChatMessage: require('./ChatMessage'),
+  SupportTicket: require('./SupportTicket'),
+  Notification: require('./Notification'),
+  FAQ: require('./FAQ'),
+  KnowledgeBase: require('./KnowledgeBase'),
+  Review: require('./Review'),
+  ContactMessage: require('./ContactMessage'),
+  AuditLog: require('./AuditLog'),
+  Setting: require('./Setting'),
+};

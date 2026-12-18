@@ -1,0 +1,9 @@
+{
+  "name": "AureliaDrive AI Support",
+  "short_name": "AureliaDrive",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080F20",
+  "theme_color": "#2563EB",
+  "description": "AI-Powered Car Rental Customer Support Platform"
+}
